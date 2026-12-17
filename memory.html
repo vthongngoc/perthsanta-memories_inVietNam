@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111114">
+    <title>Vietnam Memories — Where Memories Stay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .memory-hero {
+            background: radial-gradient(circle at 80% 30%, #42121d 0, #211116 40%, #111114 100%);
+            color: #fff;
+            padding: 76px 7.5% 66px;
+            text-align: center
+        }
+
+        .memory-hero .eyebrow {
+            color: #ff7186
+        }
+
+        .memory-hero h1 {
+            font: 600 clamp(38px, 6vw, 68px)/1.12 'Playfair Display', serif;
+            margin: 16px auto 12px;
+            max-width: 900px
+        }
+
+        .memory-hero h1 em {
+            color: #e52b48
+        }
+
+        .memory-hero p:last-child {
+            color: #d1cbd0;
+            font-size: 12px;
+            letter-spacing: 1px
+        }
+
+        .memory-meta {
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            flex-wrap: wrap;
+            margin-top: 28px;
+            color: #ddd;
+            font-size: 10px;
+            letter-spacing: 1px
+        }
+
+        .memory-meta span b {
+            color: #ff7186;
+            font-weight: 600;
+            margin-right: 7px
+        }
+
+        .memory-body {
+            width: min(790px, 86%);
+            margin: 0 auto;
+            padding: 70px 0 85px
+        }
+
+        .memory-cover {
+            height: 320px;
+            background: linear-gradient(135deg, #25252b, #5b1725 58%, #17171b);
+            border: 9px solid white;
+            box-shadow: 0 18px 45px #0002;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            margin: 0 auto 52px;
+            max-width: 650px;
+            position: relative
+        }
+
+        .memory-cover .cover-caption {
+            font: italic 24px 'Playfair Display', serif;
+            padding: 25px
+        }
+
+        .memory-cover small {
+            display: block;
+            font: 700 8px 'DM Sans', sans-serif;
+            letter-spacing: 2px;
+            color: #ffb5c0;
+            margin-bottom: 12px
+        }
+
+        .memory-article {
+            font-size: 14px;
+            line-height: 2.05;
+            color: #41424a
+        }
+
+        .memory-article p {
+            margin: 0 0 19px
+        }
+
+        .memory-article .lead {
+            font: italic 21px/1.7 'Playfair Display', serif;
+            color: #8c2639;
+            margin-bottom: 28px
+        }
+
+        .memory-article h2 {
+            font: 600 27px 'Playfair Display', serif;
+            color: #17171b;
+            margin: 34px 0 13px
+        }
+
+        .memory-article blockquote {
+            border-left: 3px solid #c8102e;
+            margin: 34px 0;
+            padding: 10px 0 10px 22px;
+            font: italic 22px/1.65 'Playfair Display', serif;
+            color: #9c263b
+        }
+
+        .memory-message {
+            margin: 44px 0 0;
+            padding: 30px 32px;
+            background: #17171b;
+            color: white;
+            border-top: 3px solid #c8102e
+        }
+
+        .memory-message .eyebrow {
+            color: #ff7186
+        }
+
+        .memory-message h2 {
+            font: italic 27px 'Playfair Display', serif;
+            margin: 10px 0 12px
+        }
+
+        .memory-message p {
+            font-size: 13px;
+            line-height: 1.9;
+            color: #e0dce0;
+            margin: 0
+        }
+
+        .memory-note {
+            font-size: 11px;
+            color: #898b92;
+            line-height: 1.8;
+            margin-top: 24px;
+            padding: 14px 17px;
+            border: 1px dashed #c8c8cc
+        }
+
+        .memory-nav {
+            display: flex;
+            justify-content: space-between;
+            gap: 14px;
+            margin-top: 38px;
+            flex-wrap: wrap
+        }
+
+        .memory-nav a {
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-decoration: none;
+            color: #a52b40;
+            border-bottom: 1px solid #a52b40;
+            padding-bottom: 5px
+        }
+
+        .back-home {
+            display: inline-block;
+            margin-top: 28px;
+            color: #fff;
+            background: #c8102e;
+            border-radius: 30px;
+            padding: 13px 21px;
+            text-decoration: none;
+            font-size: 9px;
+            letter-spacing: 1px
+        }
+
+        @media(max-width:600px) {
+            .memory-hero {
+                padding: 55px 6%
+            }
+
+            .memory-meta {
+                gap: 12px
+            }
+
+            .memory-body {
+                padding: 48px 0
+            }
+
+            .memory-cover {
+                height: 220px
+            }
+
+            .memory-article {
+                font-size: 13px
+            }
+
+            .memory-article .lead {
+                font-size: 18px
+            }
+
+            .memory-message {
+                padding: 24px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="announcement"><span>♡</span> A little place for a story we never want to forget <span>♡</span></div>
+    <header class="site-header"><a class="brand" href="index.html">P<span>S</span><small>WHERE MEMORIES STAY</small></a>
+        <nav><a href="index.html#home">HOME</a><a href="index.html#timeline">VIETNAM JOURNEY</a><a
+                href="index.html#moments">GALLERY</a></nav>
+    </header>
+    <main id="memoryRoot">
+        <section class="memory-hero">
+            <p class="eyebrow">A CHAPTER FROM OUR VIETNAM JOURNEY</p>
+            <h1>Every visit,<br><em>a story to keep.</em></h1>
+            <p>WHERE MEMORIES STAY · PERTHSANTA</p>
+        </section>
+        <div class="memory-body">
+            <p>Đang mở trang nhật ký...</p>
+        </div>
+    </main>
+    <footer><a class="brand" href="index.html">P<span>S</span><small>WHERE MEMORIES STAY</small></a>
+        <p>Vthngoc ♡</p><a href="index.html#timeline" class="back-top">BACK TO JOURNEY ↑</a>
+    </footer>
+
+    <script>
+        const chapters = {
+            'perfect-10-liners': {
+                date: '11 OCTOBER 2025',
+                title: 'Perfect 10 Liners — Vietnam',
+                subtitle: 'A first hello, a memory that stays.',
+                event: 'PERFECT 10 LINERS: FAN MEETING IN VIETNAM',
+                venue: 'Trung tâm Văn hóa Quận 10, TP. Hồ Chí Minh',
+                time: '13:30 · Saturday, 11.10.2025',
+                status: 'THE FIRST VIETNAM CHAPTER',
+                coverImage: 'assets/photos/ps_pf10lv2.png',
+
+                paragraphs: [
+                    `Có lẽ trong hành trình yêu mến một ai đó, điều khiến chúng ta hạnh phúc nhất không chỉ là được nhìn thấy họ qua màn hình, mà còn là một ngày có thể thật sự ở cùng một nơi, cùng hít thở bầu không khí của một sự kiện và biết rằng khoảng cách giữa thần tượng và người hâm mộ đã gần hơn một chút.
+
+                Ngày 11 tháng 10 năm 2025 là một ngày như thế. PerthSanta cùng các diễn viên của Perfect 10 Liners đã đến Việt Nam, mang theo một cuộc hẹn mà Little Devils đã có dịp mong chờ từ trước. Đó là lần đầu tiên chúng ta có một dấu mốc để gọi tên trong hành trình PerthSanta tại Việt Nam.`,
+
+                    `Trước ngày hôm ấy, có lẽ mỗi người đều đã trải qua những cảm xúc rất riêng. Là những lần kiểm tra lại thông tin sự kiện, những cuộc trò chuyện không hồi kết, những tấm ảnh được lưu về điện thoại, hay đơn giản là cứ nghĩ đến ngày được gặp họ thì lại thấy vui. Có người đã chuẩn bị từ rất sớm, có người phải sắp xếp công việc, học tập và cả một chuyến đi chỉ để có mặt trong buổi hẹn ấy.
+
+                Những điều đó nghe có vẻ nhỏ bé, nhưng khi đặt cạnh nhau, chúng tạo thành một phần rất đẹp của kỷ niệm.`,
+
+                    `Buổi fan meeting được tổ chức lúc 13:30 ngày 11/10/2025 tại Trung tâm Văn hóa Quận 10, TP. Hồ Chí Minh. Một ngày, một địa điểm, một cái tên sự kiện. Nhưng với những người đã chờ đợi, đó còn là nhiều điều hơn thế.
+
+                Đó có thể là cảm giác hồi hộp khi đến gần địa điểm tổ chức, là lúc nhìn thấy những tấm poster quen thuộc, là niềm vui khi bắt gặp những người bạn cũng yêu mến PerthSanta. Có thể chúng ta đã chụp rất nhiều ảnh, quay rất nhiều video, hoặc chỉ muốn cất điện thoại xuống một chút để tận hưởng khoảnh khắc trước mắt.`,
+
+                    `Perfect 10 Liners là một phần ký ức đặc biệt bởi đây là nơi nhiều khán giả biết đến và dõi theo những câu chuyện của các nhân vật, trong đó có Perth và Santa. Khi những gương mặt từng xuất hiện trên màn ảnh bước ra sân khấu ngoài đời thực, cảm giác ấy thật khó diễn tả thành lời.
+
+                Có những điều khi xem qua màn hình, chúng ta chỉ có thể mỉm cười. Nhưng khi được chứng kiến trực tiếp, cảm xúc lại trở nên gần gũi và đáng nhớ hơn rất nhiều. Có lẽ vì vậy mà một buổi gặp gỡ có thể ở lại trong lòng người hâm mộ lâu hơn chính khoảng thời gian nó diễn ra.`,
+
+                    `Nếu hỏi điều gì đáng giữ lại nhất trong chương đầu tiên này, có lẽ mỗi Little Devil sẽ có một câu trả lời khác nhau. Người nhớ tấm vé đầu tiên, người nhớ bức ảnh chụp cùng bạn bè, người nhớ một khoảnh khắc trên sân khấu. Cũng có người chỉ nhớ cảm giác hạnh phúc khi biết rằng PerthSanta đã từng có mặt tại Việt Nam và chúng ta đã cùng nhau đón chào họ.
+
+                Vì thế, trang nhật ký này không chỉ dành cho những bức ảnh đẹp nhất. Mình muốn giữ cả những tấm hình hơi mờ, những đoạn video quay vội, những món đồ đã mang theo và cả những dòng ghi chú vụng về. Bởi sau nhiều năm, có khi chính những điều bình thường ấy lại khiến chúng ta nhớ nhất.`,
+
+                    `Nhìn lại ngày 11/10/2025, mình nghĩ đây không chỉ là một sự kiện đã diễn ra. Đây là lời chào đầu tiên, là trang mở đầu cho một hành trình mà chúng ta chưa biết sẽ có thêm bao nhiêu lần gặp gỡ, bao nhiêu chuyến đi và bao nhiêu câu chuyện mới.
+
+                Cảm ơn vì đã có một ngày như thế. Cảm ơn PerthSanta đã đến Việt Nam, và cảm ơn Little Devils vì đã cùng nhau biến một cuộc hẹn thành ký ức.`
+                ],
+
+                messageTitle: 'Our first hello will always have a special place.',
+                message: `Có những ngày dù đã đi qua rất lâu, chỉ cần nhìn lại một bức ảnh thôi cũng đủ khiến mình mỉm cười. Cảm ơn ngày đầu tiên đã đưa PerthSanta đến gần Little Devils tại Việt Nam. Mong rằng nhiều năm sau, khi mở lại trang này, chúng ta vẫn nhớ mình đã từng háo hức, từng hạnh phúc và từng có một ngày đẹp đến như vậy.`
+            },
+
+            'time-stopper': {
+                date: '07 MARCH 2026',
+                title: 'PerthSanta: Time Stopper',
+                subtitle: 'A day we wished could last a little longer.',
+                event: 'PERTH SANTA: TIME STOPPER IN VIETNAM',
+                venue: 'Nhà hát Hòa Bình, 240 đường 3/2, TP. Hồ Chí Minh',
+                time: '07.03.2026',
+                status: 'THE SECOND VIETNAM CHAPTER',
+                coverImage: 'assets/photos/ps_fcvn.png',
+
+                paragraphs: [
+                    `Sau lần gặp gỡ đầu tiên, chúng ta lại có thêm một cuộc hẹn. Lần này, không còn là cảm giác bỡ ngỡ của một ngày đầu tiên nữa. Đó là niềm vui khi biết rằng PerthSanta đã trở lại Việt Nam, và những người từng mong chờ họ lại có thêm một cơ hội để gặp nhau.
+
+                Ngày 07 tháng 03 năm 2026, PerthSanta đến Việt Nam với chương trình mang tên Time Stopper. Chỉ cần nhìn thấy cái tên ấy thôi, mình đã nghĩ đến một điều rất quen thuộc trong lòng người hâm mộ: giá như những khoảnh khắc hạnh phúc có thể kéo dài thêm một chút.`,
+
+                    `Có lẽ ai từng tham dự một buổi fan meeting hay fancon đều hiểu cảm giác này. Chúng ta có thể đếm ngược suốt nhiều ngày, chuẩn bị mọi thứ thật cẩn thận, mong chờ đến mức chỉ muốn thời gian trôi nhanh hơn. Nhưng đến khi sự kiện thật sự bắt đầu, mọi thứ lại trôi qua nhanh đến bất ngờ.
+
+                Từ lúc chuẩn bị đi, lúc đến địa điểm tổ chức, lúc nhìn thấy sân khấu cho đến khi chương trình kết thúc, từng khoảng thời gian đều trở nên đáng quý. Có những khoảnh khắc khi đang diễn ra, ta chỉ muốn được sống trọn vẹn trong đó. Đến lúc trở về nhà, chúng lại trở thành những điều mà mình muốn xem đi xem lại.`,
+
+                    `Time Stopper được tổ chức tại Nhà hát Hòa Bình, số 240 đường 3/2, TP. Hồ Chí Minh. Đây là một cuộc hẹn mang màu sắc riêng, đánh dấu lần trở lại tiếp theo của PerthSanta tại Việt Nam.
+
+                Mình nghĩ điều đặc biệt của một lần trở về không chỉ nằm ở sân khấu hay chương trình được chuẩn bị. Đó còn là cảm giác thân thuộc khi được gặp lại những gương mặt mình yêu mến, được nhìn thấy cộng đồng Little Devils tiếp tục có mặt và cùng nhau dành tình cảm cho hai bạn.`,
+
+                    `Có thể sau sự kiện, điện thoại của chúng ta lại đầy thêm những bức ảnh và video mới. Có thể một vài tấm hình được đặt làm hình nền, một đoạn fancam được xem lại nhiều lần, hay một khoảnh khắc nhỏ được kể đi kể lại trong những cuộc trò chuyện với bạn bè.
+
+                Mỗi người sẽ mang về một phần ký ức khác nhau. Không nhất thiết phải là khoảnh khắc lớn nhất hay hoàn hảo nhất. Đôi khi chỉ một biểu cảm, một nụ cười hoặc một giây phút khiến mình bất ngờ vui đến mức không kịp chuẩn bị cũng đã đủ để nhớ thật lâu.`,
+
+                    `Khi đặt Time Stopper cạnh lần gặp gỡ đầu tiên, mình nhận ra hành trình này đã có thêm một trang mới. Chúng ta không còn chỉ nhìn lại một ngày duy nhất nữa. Đã có lần đầu tiên, đã có lần trở lại, và mỗi lần như thế lại khiến câu chuyện PerthSanta tại Việt Nam trở nên đầy đặn hơn.
+
+                Có lẽ điều đáng quý nhất là sau mỗi cuộc hẹn, tình cảm vẫn còn ở đó. Sự kiện có thể kết thúc, sân khấu có thể tắt đèn, mọi người rồi cũng trở về với cuộc sống thường ngày. Nhưng những gì đã cảm nhận trong ngày hôm ấy vẫn có thể ở lại rất lâu.`,
+
+                    `Time Stopper, đúng như cái tên của mình, nhắc chúng ta rằng có những khoảnh khắc dù không thể giữ lại mãi mãi, vẫn có thể được cất giữ bằng một cách khác. Một bức ảnh, một đoạn video, một tấm vé hay vài dòng nhật ký đều có thể giúp chúng ta quay lại ngày hôm ấy.
+
+                Và rồi, khi nhìn thấy lời hẹn tiếp theo mang tên Sweet Encounter, chúng ta lại có thêm một lý do để mong chờ.`
+                ],
+
+                messageTitle: 'Some moments pass. The feeling stays.',
+                message: `Ước gì thời gian có thể chậm lại một chút trong những ngày mình hạnh phúc. Nhưng có lẽ điều đẹp nhất không phải là giữ một khoảnh khắc đứng yên, mà là dù nó đã qua, chúng ta vẫn có thể nhớ về và mỉm cười. Cảm ơn Time Stopper vì đã cho Little Devils thêm một chương thật đẹp trong hành trình này.`
+            },
+
+            'sweet-encounter': {
+                date: '09 JANUARY 2027',
+                title: 'PerthSanta: Sweet Encounter',
+                subtitle: 'A new meeting, a new memory waiting to be made.',
+                event: 'PERTHSANTA: SWEET ENCOUNTER',
+                venue: 'Sân khấu C30 Hòa Bình, 141 Bắc Hải, TP. Hồ Chí Minh',
+                time: '13:30 · Saturday, 09.01.2027',
+                status: 'THE THIRD VIETNAM CHAPTER',
+                coverImage: 'assets/photos/ps_fmtSE.jpg',
+
+                paragraphs: [
+                    `Có những cuộc hẹn mà chỉ cần nghĩ đến thôi cũng đã thấy vui. Và Sweet Encounter chính là một cuộc hẹn như thế. Sau hai lần gặp gỡ trước đó, PerthSanta lại chuẩn bị trở về Việt Nam, mang đến cho Little Devils thêm một ngày để chờ đợi, chuẩn bị và hy vọng sẽ có thật nhiều điều đáng nhớ.
+
+                Ngày 09 tháng 01 năm 2027 được đánh dấu trên lịch như một lời hẹn mới. Lần này, chúng ta sẽ gặp lại nhau trong Sweet Encounter — một cái tên nghe thật dịu dàng, giống như cảm giác mà mình mong rằng mỗi người sẽ mang theo sau ngày gặp gỡ.`,
+
+                    `Có thể bạn đã bắt đầu đếm ngược từ khi sự kiện được công bố. Có thể bạn đang nghĩ xem sẽ mặc gì, chuẩn bị món quà nào, mang theo chiếc máy ảnh nào hoặc sẽ đi cùng ai. Có người sẽ đến từ rất sớm, có người phải di chuyển một quãng đường dài, cũng có người chỉ mong mọi thứ diễn ra thật suôn sẻ để có thể tận hưởng trọn vẹn ngày hôm ấy.
+
+                Mỗi sự chuẩn bị đều chứa đựng một chút tình cảm. Và mình nghĩ đó cũng là một phần rất đẹp của việc yêu mến một nghệ sĩ: chúng ta không chỉ chờ đến ngày được gặp họ, mà còn tìm thấy niềm vui trong cả khoảng thời gian chuẩn bị cho cuộc gặp gỡ ấy.`,
+
+                    `Theo thông tin sự kiện, Sweet Encounter dự kiến diễn ra lúc 13:30 ngày thứ Bảy, 09/01/2027 tại Sân khấu C30 Hòa Bình, số 141 Bắc Hải, TP. Hồ Chí Minh.
+
+                Một lần nữa, Việt Nam sẽ là nơi PerthSanta có thêm một cuộc gặp gỡ cùng người hâm mộ. Mình mong rằng ngày hôm ấy sẽ thật ấm áp, rằng sân khấu sẽ tràn ngập tiếng cổ vũ, những nụ cười và những khoảnh khắc mà khi trở về, chúng ta sẽ muốn kể lại thật nhiều lần.`,
+
+                    `Trang này hiện vẫn đang được để dành cho những điều chưa diễn ra. Mình chưa muốn viết thay những cảm xúc mà chúng ta sẽ thật sự trải qua, cũng không muốn tưởng tượng trước những khoảnh khắc chưa được nhìn thấy. Bởi những kỷ niệm đẹp nhất nên được kể lại bằng chính trải nghiệm của người đã có mặt ở đó.
+
+                Sau sự kiện, hãy quay lại đây và viết tiếp nhé. Có thể thêm một tấm vé, một bức ảnh chụp cùng bạn bè, một đoạn video ngắn, hình ảnh sân khấu hoặc vài dòng kể về khoảnh khắc khiến bạn vui nhất. Đừng ngại ghi lại cả những điều rất nhỏ, vì biết đâu nhiều năm sau, chính chúng sẽ khiến bạn nhớ lại ngày hôm ấy rõ ràng nhất.`,
+
+                    `Mình mong rằng khi Sweet Encounter khép lại, mỗi Little Devil đều có thể mang về một điều gì đó thật đẹp. Có thể là một khoảnh khắc được nhìn thấy PerthSanta ở khoảng cách gần hơn, một lời chia sẻ khiến mình xúc động, một tấm hình yêu thích hoặc đơn giản là cảm giác hạnh phúc vì đã có mặt trong ngày hôm ấy.
+
+                Và nếu có điều gì chưa được như mong đợi, cũng không sao cả. Một ngày đáng nhớ không nhất thiết phải hoàn hảo. Chỉ cần chúng ta đã dành tình cảm, đã chờ đợi và đã có mặt bằng tất cả sự chân thành của mình, vậy cũng đã là một điều đáng trân trọng.`,
+
+                    `Khi chương này được viết tiếp, Sweet Encounter sẽ trở thành một phần trong hành trình PerthSanta tại Việt Nam. Nhưng câu chuyện của chúng ta sẽ không dừng lại ở đây. Sẽ còn những lần trở về, những địa điểm mới, những sân khấu mới và những ngày mà hôm nay chúng ta chưa thể biết trước.
+
+                Where Memories Stay được tạo ra để dành chỗ cho tất cả những điều ấy. Không phải chỉ để lưu lại những ngày đã qua, mà còn để chờ đón những ký ức chưa đến.`
+                ],
+
+                messageTitle: 'A new day, a new memory, a little more love.',
+                message: `Mong Sweet Encounter sẽ là một ngày thật ấm áp và trọn vẹn đối với PerthSanta và tất cả Little Devils. Mong rằng những tình cảm được gửi đi sẽ đến nơi, những nụ cười sẽ được lưu lại và mỗi người đều có một câu chuyện riêng để mang về. Hẹn gặp nhau trong ngày đặc biệt ấy. Và sau đó, chúng ta sẽ cùng nhau viết tiếp trang nhật ký này.`
+            }
+        };
+
+        const params = new URLSearchParams(location.search);
+        const id = params.get('chapter');
+        const c = chapters[id];
+        const root = document.getElementById('memoryRoot');
+
+        if (!c) {
+            root.innerHTML = `
+            <section class="memory-hero">
+                <p class="eyebrow">MEMORY NOT FOUND</p>
+                <h1>This page is waiting<br><em>to be written.</em></h1>
+                <a class="back-home" href="index.html#timeline">BACK TO JOURNEY</a>
+            </section>`;
+        } else {
+            document.title = c.title + ' — Where Memories Stay';
+
+            const paras = c.paragraphs
+                .map((p, i) => `<p class="${i === 0 ? 'lead' : ''}">${p.trim()}</p>`)
+                .join('');
+
+            const order = [
+                'perfect-10-liners',
+                'time-stopper',
+                'sweet-encounter'
+            ];
+
+            const idx = order.indexOf(id);
+
+            const prev = idx > 0
+                ? `<a href="memory.html?chapter=${order[idx - 1]}">← PREVIOUS MEMORY</a>`
+                : '';
+
+            const next = idx < order.length - 1
+                ? `<a href="memory.html?chapter=${order[idx + 1]}">NEXT MEMORY →</a>`
+                : '';
+
+            root.innerHTML = `
+            <section class="memory-hero">
+                <p class="eyebrow">${c.status}</p>
+                <p>WHERE MEMORIES STAY · PERTHSANTA</p>
+            </section>
+
+            <article class="memory-body">
+
+                <div class="memory-cover">
+                    <img
+                        src="${c.coverImage}"
+                        alt="${c.title}"
+                        class="memory-cover-image"
+                    >
+                </div>
+
+                <div class="memory-cover-caption">
+                    <p class="eyebrow">${c.date} · VIETNAM</p>
+                    <h1>${c.title}</h1>
+                    <p class="memory-subtitle">${c.subtitle}</p>
+                </div>
+
+                <div class="memory-meta">
+                    <span><b>EVENT</b>${c.event}</span>
+                    <span><b>VENUE</b>${c.venue}</span>
+                    <span><b>TIME</b>${c.time}</span>
+                </div>
+
+                <div class="memory-article">
+                    ${paras}
+
+                    <div class="memory-message">
+                        <p class="eyebrow">A MESSAGE TO KEEP</p>
+                        <h2>${c.messageTitle}</h2>
+                        <p>${c.message}</p>
+                    </div>
+                </div>
+
+                <div class="memory-nav">
+                    ${prev}
+                    ${next}
+                </div>
+
+                <a class="back-home" href="index.html#timeline">
+                    ← BACK TO VIETNAM JOURNEY
+                </a>
+
+            </article>`;
+        }
+    </script>
+
+</body>
+
+</html>

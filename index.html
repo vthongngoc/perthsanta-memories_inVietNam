@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111114">
+  <title>Where Memories Stay — PerthSanta Vietnam Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="announcement"><span>♡</span> A little place for a story we never want to forget <span>♡</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home">P<span>S</span><small>WHERE MEMORIES STAY</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">HOME</a><a href="#beginning">ABOUT</a><a href="#timeline">VIETNAM JOURNEY</a>
+      <a href="#moments">GALLERY</a><a href="#vietnam">NEXT MEETING</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE ARCHIVE OF OUR SPECIAL DAYS</p>
+        <h1>Where<br><em>Memories</em><br>Stay.</h1>
+        <p class="hero-desc">Nơi lưu giữ những lần gặp gỡ, những chuyến trở về và những khoảnh khắc không muốn quên. Dù
+          thời gian trôi qua, ký ức vẫn luôn ở đó.</p>
+        <a class="pill-button" href="#timeline">EXPLORE OUR MEMORIES <span>↗</span></a>
+        <div class="hero-note"><span class="sparkle">✳</span> a memory book made with love, by Little Devils</div>
+      </div>
+      <div class="hero-art">
+        <div class="photo-frame hero-photo">
+          <div class="photo-placeholder">
+            <img src="assets/photos/ps.jpg" alt="PerthSanta">
+          </div>
+        </div>
+        <div class="sticker sticker-one">♡ forever<br>and always</div>
+        <div class="sticker sticker-two">PERTH<br>×<br>SANTA</div>
+        <span class="doodle doodle-star">✳</span><span class="doodle doodle-heart">♡</span>
+      </div>
+    </section>
+
+    <section class="intro-band">
+      <p class="eyebrow">EVERY VISIT LEAVES A MEMORY</p>
+      <h2>“Mỗi lần trở về,<br><em>lại có thêm một ký ức.</em>”</h2>
+      <p>Đây là cuốn nhật ký ghi lại hành trình PerthSanta đến Việt Nam — từ những sân khấu đầu tiên, những lần gặp gỡ,
+        đến các khoảnh khắc mà Little Devils muốn giữ lại thật lâu.</p>
+    </section>
+
+    <section class="section-wrap story-section" id="beginning">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A PLACE FOR EVERY MEMORY</p>
+          <h2>A story worth <em>keeping</em></h2>
+        </div>
+        <span class="chapter-number"></span>
+      </div>
+      <div class="story-grid">
+        <div class="story-photo photo-placeholder tall">
+          <img src="assets/photos/ps_pf10l.png" alt="PerthSanta - The First Chapter">
+        </div>
+        <div class="story-text">
+          <span class="date-label">A NOTE FROM LITTLE DEVILS</span>
+          <h3>Có những ngày<br>mình sẽ nhớ mãi.</h3>
+          <p>Mỗi chuyến PerthSanta đến Việt Nam đều mang theo một câu chuyện riêng. Hãy lưu lại ngày tháng, địa điểm,
+            hình ảnh và cảm xúc của bạn ở đây — để sau này nhìn lại, mọi thứ vẫn còn nguyên vẹn.</p>
+          <blockquote>“Some beginnings become our favorite memories.”</blockquote>
+          <span class="signature">— with love, Little Devils ♡</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="section-wrap">
+        <div class="section-heading centered">
+          <div>
+            <p class="eyebrow">THE VIETNAM CHAPTERS</p>
+            <h2>Every <em>return</em></h2>
+            <p class="subheading">Những lần PerthSanta đặt chân đến Việt Nam — và những câu chuyện vẫn đang được viết
+              tiếp.</p>
+          </div>
+          <span class="chapter-number"></span>
+        </div>
+        <div class="timeline" id="timelineList"></div>
+      </div>
+    </section>
+
+    <section class="section-wrap gallery-section" id="moments">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FRAGMENTS OF OUR JOURNEY</p>
+          <h2>Little <em>moments</em></h2>
+          <p class="subheading">Ảnh, video và những dòng ghi chú nhỏ lưu giữ cảm xúc của từng lần gặp gỡ.</p>
+        </div>
+        <span class="chapter-number"></span>
+      </div>
+      <div class="filter-bar" id="galleryFilters">
+        <div class="gallery-filters">
+          <button class="filter active" data-filter="all">
+            ALL MEMORIES
+          </button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="vietnam-section" id="vietnam">
+      <div class="section-wrap vietnam-inner">
+        <p class="eyebrow">UNTIL WE MEET AGAIN</p>
+        <div class="vietnam-title">Until the next<br><em>hello.</em></div>
+        <p class="vietnam-desc">Một cuộc hẹn mới đang chờ phía trước. Cùng đếm ngược đến ngày được gặp lại PerthSanta
+          tại Việt Nam nhé!</p>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">---</strong><span>DAYS</span></div><i>:</i>
+          <div><strong id="hours">--</strong><span>HOURS</span></div><i>:</i>
+          <div><strong id="minutes">--</strong><span>MINUTES</span></div><i>:</i>
+          <div><strong id="seconds">--</strong><span>SECONDS</span></div>
+        </div>
+        <div class="return-date">09.01.2027 <span>♡</span> VIETNAM</div>
+        <div class="return-photo photo-placeholder"><img src="assets/photos/ps_fmtSEv4.png" alt="PerthSanta"></div>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="closing-flower">✳</div>
+      <p class="eyebrow">UNTIL THE NEXT CHAPTER</p>
+      <h2>The story<br><em>goes on.</em></h2>
+      <p>Cảm ơn vì đã cùng lưu giữ những dấu mốc này. Mong rằng sẽ còn thật nhiều chuyến trở về, thật nhiều lần gặp gỡ
+        và thật nhiều ký ức mới để viết tiếp.</p>
+      <div class="closing-sign">With love, always ♡</div>
+      <div class="closing-tag">#PerthSanta · #LittleDevils</div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">P<span>S</span><small>WHERE MEMORIES STAY</small></a>
+    <p>Vthngoc ♡</p><a href="#home" class="back-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">×</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Ảnh trước">‹</button>
+    <div class="lightbox-content">
+      <div class="lightbox-image photo-placeholder" id="lightboxImage"></div>
+      <div class="lightbox-photo-counter" id="lightboxPhotoCounter"></div>
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxCaption"></p>
+      <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+      <div class="lightbox-event-nav">
+        <button type="button" class="lightbox-event-btn" id="prevEventBtn">← SỰ KIỆN TRƯỚC</button>
+        <span class="lightbox-event-label" id="lightboxEventLabel"></span>
+        <button type="button" class="lightbox-event-btn" id="nextEventBtn">SỰ KIỆN TIẾP →</button>
+      </div>
+    </div>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Ảnh tiếp">›</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
